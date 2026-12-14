@@ -1,8 +1,6 @@
 #  
-Multi-scale Temporal Decomposition Transformer: A Robust Framework for Multi-Regional Power Load Forecasting
-
 This repository contains the official PyTorch implementation for the paper: 
-**"Multi-scale Temporal Decomposition Transformer: A Robust Framework for Multi-Regional Power Load Forecasting"**.
+**"MTDT: A Data-to-Forecast Pipeline for Weather-Aware Regional Power Load Forecasting"**.
 
 ## Project Structure
 
